@@ -56,3 +56,4 @@ else
 fi
     echo "-${category}: ${tx_count} transactions (\$${app_vol} approved, ${iss_count} issues) ${flag}"
 done | sort
+CARD_NUMBER=4111-2222-3333-4444
